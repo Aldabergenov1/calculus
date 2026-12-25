@@ -1,44 +1,45 @@
-// The roadmap: a graph over columns, as in the first estimate of an area. A section is a column, a lesson is a cell of it,
-// and the cells of finished lessons fill with blue, so the area under the curve accumulates while the reader goes on.
+// The roadmap: a parabola that nobody draws, it appears as the envelope of its tangents. A lesson is a point of contact. The chosen one shows
+// its tangent, and the area to the left of it is filled: slope and area, the two halves of the course.
+import { glide, mix, nodes, number, path, radius, slide } from '../site/picture.js';
 
-/** Cells in a square from -250 to 250: centers of the lessons, the side of a cell, tops of the columns, the base line.
- *  rows: how many lessons each section has. A section too long for one column takes several. */
-export function layout(rows) {
-  const cap = Math.max(6, Math.ceil(Math.sqrt(rows.reduce((a, b) => a + b, 0))));
-  const columns = rows.flatMap((n) => { const parts = Math.ceil(n / cap); return Array.from({ length: parts }, (_, k) => Math.floor((n + k) / parts)); });
-  const tallest = Math.max(...columns), side = Math.min(110, 450 / columns.length, 430 / tallest);
-  const left = (-columns.length * side) / 2, base = (tallest * side) / 2 + 8;
-  const x = (i) => left + (i + 0.5) * side;
-  return {
-    side, base, left,
-    points: columns.flatMap((n, i) => Array.from({ length: n }, (_, j) => [x(i), base - (j + 0.5) * side])),
-    tops: columns.map((n, i) => [x(i), base - n * side]),
-  };
+const WIDTH = 620, HEIGHT = 560, A = 284, B = 372, FLOOR = 470; // the parabola y = x² for x from -1 to 1 in the units of the picture
+const at = (x) => [WIDTH / 2 + A * x, FLOOR - B * x * x], steep = (x) => 2 * B * x / A;
+
+/** Points of contact for n lessons, equally spaced along the curve, places of the circles and their radius. Many lessons stand in two rows. */
+export function layout(n) {
+  const N = 2000, length = [0], x = (i) => -1 + 2 * i / N;
+  for (let i = 1; i <= N; i++) { const [p, q] = [at(x(i - 1)), at(x(i))]; length.push(length[i - 1] + Math.hypot(q[0] - p[0], q[1] - p[1])); }
+  const contacts = Array.from({ length: n }, (_, k) => x(length.findIndex((l) => l >= length[N] * (k + 0.4) / (n - 0.2))));
+  return [1, 2].map((rows) => {
+    const points = contacts.map((c, k) => { const m = steep(c), d = Math.hypot(1, m), off = (k % rows - (rows - 1) / 2) * 29, p = at(c); return [p[0] - off * m / d, p[1] - off / d]; });
+    return { contacts, points, size: radius(points, 13.5) };
+  }).reduce((a, b) => (b.size > a.size + 1 ? b : a));
 }
 
-/** A smooth curve through the tops of the columns, from the left edge of the first one to the right edge of the last. */
-function curve(tops, side) {
-  const y = (i) => tops[Math.max(0, Math.min(tops.length - 1, i))][1], slope = (i) => ((y(i + 1) - y(i)) * (y(i) - y(i - 1)) > 0 ? (y(i + 1) - y(i - 1)) / 2 : 0); // level at tops and plateaus, so the curve does not rise above the columns
-  const all = [[tops[0][0] - side / 2, y(0), 0], ...tops.map(([x, top], i) => [x, top, slope(i)]), [tops.at(-1)[0] + side / 2, y(tops.length - 1), 0]];
-  const n = (v) => v.toFixed(1);
-  return all.slice(1).reduce((path, [x, top, k], i) => {
-    const [x0, y0, k0] = all[i], step = (x - x0) / 3;
-    return `${path} C ${n(x0 + step)} ${n(y0 + (k0 * step) / side)} ${n(x - step)} ${n(top - (k * step) / side)} ${n(x)} ${n(top)}`;
-  }, `M ${n(all[0][0])} ${n(all[0][1])}`);
+/** The part of the tangent at x that is inside the picture. */
+function tangent(x) {
+  const [px, py] = at(x), m = steep(x), xs = [0, WIDTH];
+  if (Math.abs(m) > 0.05) { const cross = [0, HEIGHT].map((y) => px - (y - py) / m).sort((a, b) => a - b); xs[0] = Math.max(0, cross[0]); xs[1] = Math.min(WIDTH, cross[1]); }
+  return xs.map((v) => [v, py - m * (v - px)]);
 }
 
 /**
  * Markup of the map. The shell expects links a.node with data-k, the number of the lesson from zero.
- * lessons: [{ id, title, stage }]; isDone(id); here: id of the lesson where the reader stopped, or null; dark: theme; t: texts.
+ * lessons: [{ id, title, stage }]; isDone(id); here: id of the lesson where the reader stopped, or null; dark: theme; phone: a narrow screen; t: texts.
  */
-export function drawMap({ lessons, isDone, here, t }) {
-  const rows = [...new Set(lessons.map((l) => l.stage))].map((s) => lessons.filter((l) => l.stage === s).length);
-  const { points, tops, side, base, left } = layout(rows), a = side - 5, x0 = left - 14;
-  const axes = `<path class="axis" d="M ${x0 - 8} ${base} H ${(-left + 24).toFixed(1)} M ${x0} ${base + 8} V ${(Math.min(...tops.map((p) => p[1])) - 24).toFixed(1)}"/>`;
-  const nodes = lessons.map((l, k) => {
-    const [x, y] = points[k], state = [l.id === here && 'here', isDone(l.id) && 'done'].filter(Boolean).join(' ');
-    const label = `${t.lesson(k + 1)}: ${l.title}${isDone(l.id) ? `, ${t.done}` : ''}${l.id === here ? `, ${t.here}` : ''}`;
-    return `<a class="node ${state}" href="#lesson/${l.id}" data-k="${k}" aria-label="${label}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><rect x="${(-a / 2).toFixed(1)}" y="${(-a / 2).toFixed(1)}" width="${a.toFixed(1)}" height="${a.toFixed(1)}" rx="3"/><text style="font-size: ${(0.42 * side).toFixed(1)}px">${k + 1}</text></a>`;
-  }).join('');
-  return `<svg viewBox="-260 -260 520 520" role="group" aria-label="${t.mapLabel}">${axes}${nodes}<path class="graph" d="${curve(tops, side)}"/></svg>`;
+export function drawMap(props) {
+  const { contacts, points, size } = layout(props.lessons.length);
+  const own = contacts.map((x) => path(tangent(x))).join(''), between = contacts.slice(1).flatMap((x, i) => [0.25, 0.5, 0.75].map((s) => path(tangent(mix(contacts[i], x, s))))).join('');
+  return `<svg viewBox="0 0 ${WIDTH} ${HEIGHT}" role="group" aria-label="${props.t.mapLabel}"><path class="area"/><path class="web faint" d="${between}"/><path class="web" d="${own}"/><path class="tangent"/>${nodes(props, points, size)}</svg>`;
+}
+
+/** Makes the map answer to the hand, see showPicture in site/site.js. */
+export function liveMap(svg, { lessons, pick, note, t }) {
+  const { contacts, points } = layout(lessons.length), line = svg.querySelector('.tangent'), area = svg.querySelector('.area');
+  const move = glide(svg, contacts[0], (x) => {
+    line.setAttribute('d', path(tangent(x)));
+    area.setAttribute('d', path([...Array.from({ length: 80 }, (_, i) => at(mix(-1, x, i / 79))), [at(x)[0], HEIGHT], [at(-1)[0], HEIGHT]], true));
+  });
+  slide(svg, () => points, pick);
+  return (k) => { move(contacts[k]); note(t.slopeHere(number(2 * contacts[k], 2, t.locale))); };
 }

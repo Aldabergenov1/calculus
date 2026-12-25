@@ -7,7 +7,7 @@ export const COURSE = {
     brand: 'Предел', site: 'Наклон и площадь: основы анализа',
     heading: 'Наклон и площадь: основы анализа',
     intro: 'Производная измеряет наклон графика, интеграл копит площадь под ним, и оказывается, что одно действие обращает другое. Рядом с текстом открыт калькулятор: точки на графиках можно тащить, а кривую рассматривать под лупой. Хватит школьной алгебры.',
-    mapLabel: 'Уроки в столбиках под графиком', searchFor: 'например, производная',
+    mapLabel: 'Уроки на кривой, которую огибают касательные', slopeHere: (v) => `Наклон в этой точке ${v}`, searchFor: 'например, производная',
     placeholder: 'например 1/2 или √3', placeholderF: (v) => `формула от ${v}`, // hints in the fields for answers
     book: (s) => `Подробнее у Пискунова: ${s}`, // under lessons with a "book:" line
   },
@@ -15,7 +15,7 @@ export const COURSE = {
     brand: 'Limit', site: 'Slope and area: the basics of calculus',
     heading: 'Slope and area: the basics of calculus',
     intro: 'The derivative measures the slope of a graph, the integral accumulates the area under it, and one operation turns out to undo the other. A calculator is open next to the text: points on the graphs can be dragged, and a curve can be put under a magnifying glass. School algebra is enough.',
-    mapLabel: 'Lessons in columns under a graph', searchFor: 'for example, derivative',
+    mapLabel: 'Lessons on a curve wrapped by its tangents', slopeHere: (v) => `The slope at this point is ${v}`, searchFor: 'for example, derivative',
     placeholder: 'for example 1/2 or √3', placeholderF: (v) => `a formula in ${v}`, // hints in the fields for answers
     book: (s) => `More in Piskunov’s textbook: ${s}`, // under lessons with a "book:" line
   },

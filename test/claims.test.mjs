@@ -169,17 +169,15 @@ test('there is no tangent at a corner, and steep smooth graphs have one', () => 
   close(slopeAt((x) => x ** 3 - 5 * x * x, 100), 29000, 'steep'); close(slopeAt((x) => Math.sin(30 * x), 1), 30 * Math.cos(30), 'fast', 1e-4); close(slopeAt(Math.abs, 1e-2), 1, 'next to a corner');
 });
 
-test('cells of the map do not overlap and fit into the picture', () => {
-  const plan = [5, 5, 4, 4, 4, 5];
-  for (const rows of [[1], [5], plan, [60], [4, 5, 4, 4, 4, 4, 6, 6, 7, 5, 6, 5], [1, 59]]) {
-    const { points, side, tops } = layout(rows);
-    assert.equal(points.length, rows.reduce((a, b) => a + b, 0));
+test('circles of the map do not touch each other and fit into the picture', () => {
+  for (const n of [1, 5, 24, 27, 39, 60]) {
+    const { points, size } = layout(n);
+    assert.equal(points.length, n); assert.ok(size >= 10, `${n}: ${size}`);
     points.forEach((p, i) => {
-      assert.ok(Math.max(...p.map(Math.abs)) + side / 2 < 255, `${rows}`);
-      points.slice(0, i).forEach((q) => assert.ok(Math.max(Math.abs(p[0] - q[0]), Math.abs(p[1] - q[1])) > side - 1e-6, `${rows}`));
+      assert.ok([620, 560].every((most, j) => p[j] - size > 0 && p[j] + size < most), `${n}: ${p}`);
+      points.slice(0, i).forEach((q) => assert.ok(Math.hypot(p[0] - q[0], p[1] - q[1]) > 2.08 * size, `${n}`));
     });
-    assert.ok(side >= 34 && tops.every((t) => t[1] > -250), `${rows}: ${side}`);
-    const lessons = rows.flatMap((n, s) => Array.from({ length: n }, (_, k) => ({ id: `l${s}-${k}`, title: 'x', stage: `${s}` })));
+    const lessons = Array.from({ length: n }, (_, k) => ({ id: `l${k}`, title: 'x', stage: 's' }));
     assert.ok(!/NaN|undefined/.test(drawMap({ lessons, isDone: () => false, here: null, t: { lesson: String, mapLabel: '' } })));
   }
 });

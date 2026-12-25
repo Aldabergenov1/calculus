@@ -1,9 +1,11 @@
-/* Columns under a graph. Blue is the accumulated amount, orange the height, as in the calculator. Nodes have the classes "done" and "here". */
-#map-picture { --blue: #0369a1; --orange: #c2410c; }
+/* A parabola made of its tangents. Orange is the slope, blue the area, as in the calculator. Nodes have the classes "done", "here" and "on", the chosen one. */
+#map-picture { --blue: #0369a1; --orange: #c2410c; --shape: 1.107; }
 :root[data-theme=dark] #map-picture { --blue: #4fb3e8; --orange: #f0804a; }
-#map-picture svg { width: 100%; height: 100%; display: block; }
-#map-picture .axis { fill: none; stroke: var(--soft); stroke-width: 1.5; } #map-picture .graph { fill: none; stroke: var(--orange); stroke-width: 4; stroke-linecap: round; pointer-events: none; }
-#map-picture .node rect { fill: color-mix(in srgb, var(--blue) 12%, var(--bg)); stroke: var(--blue); stroke-width: 1.5; } #map-picture .node text { font-family: var(--math); text-anchor: middle; dominant-baseline: central; fill: var(--ink); }
-#map-picture .done rect { fill: var(--blue); } #map-picture .done text { fill: var(--bg); }
-#map-picture .here rect { stroke: var(--orange); stroke-width: 5; }
-#map-picture .node:is(:hover, :focus-visible) rect { stroke: var(--ink); stroke-width: 4; } #map-picture .node:focus-visible { outline: none; }
+#map-picture svg { width: 100%; height: 100%; display: block; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+#map-picture .web { fill: none; stroke: var(--blue); stroke-width: 1.15; opacity: .62; } #map-picture .faint { opacity: .24; }
+#map-picture .area { fill: var(--blue); opacity: .2; } #map-picture .tangent { fill: none; stroke: var(--orange); stroke-width: 4; stroke-linecap: round; }
+#map-picture .node circle { fill: var(--bg); stroke: var(--ink); stroke-width: 1.8; } #map-picture .node text { font-family: var(--math); text-anchor: middle; dominant-baseline: central; fill: var(--ink); }
+#map-picture .done circle { fill: var(--ink); } #map-picture .done text { fill: var(--bg); }
+#map-picture .here circle { stroke: var(--orange); stroke-width: 4; }
+#map-picture .on circle { fill: var(--orange); stroke: var(--orange); } #map-picture .on text { fill: var(--bg); }
+#map-picture .node:focus-visible { outline: none; } #map-picture .node:focus-visible circle { stroke: var(--ink); stroke-width: 4; }
