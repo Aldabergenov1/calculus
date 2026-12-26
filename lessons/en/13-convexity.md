@@ -9,7 +9,7 @@ book: I, §3.22, 3.25, 5.5, 5.9–5.11
 ## The derivative of the derivative
 
 ::: def Second derivative
-$f''=(f')'$, another notation is $\dfrac{d^2f}{dx^2}$. If $f$ is a coordinate, then $f'$ is the speed and $f''$ is the acceleration.
+$f''=(f')'$, another notation is $\dfrac{d^2f}{dx^2}$. If $f$ is a coordinate, then $f'$ is the velocity and $f''$ is the acceleration.
 :::
 
 The first derivative tells whether the graph rises. The second one tells whether the slope rises, that is, which way the graph is curved.

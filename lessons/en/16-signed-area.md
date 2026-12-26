@@ -4,7 +4,7 @@ short: Area below the axis is subtracted, and hills can be leveled
 terms: even function; odd function
 book: I, §11.3
 
-Five steps forward, five steps back. Ten steps have been made, and you stand where you started. The integral of speed answers the second question: how far you have moved. To find how much was walked, the sign has to be removed first.
+Five steps forward, five steps back. Ten steps have been made, and you stand where you started. The integral of velocity answers the second question: how far you have moved. To find how much was walked, the sign has to be removed first.
 
 ## Plus and minus
 
@@ -15,7 +15,7 @@ $\displaystyle\int_a^bf(x)\,dx$ equals the area above the axis minus the area be
 :::
 
 ::: try There and back
-Imagine that $\sin x$ is a speed. Drag the point to the right. Up to $x=\pi$ both numbers are the same and reach $2$. After that the displacement decreases and the distance grows. By $2\pi$ the displacement is zero and the distance is $4$.
+Imagine that $\sin x$ is a velocity. Drag the point to the right. Up to $x=\pi$ both numbers are the same and reach $2$. After that the displacement decreases and the distance grows. By $2\pi$ the displacement is zero and the distance is $4$.
 :::
 
 ::: def Properties of the integral

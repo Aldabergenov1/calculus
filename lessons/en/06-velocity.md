@@ -1,14 +1,14 @@
-title: Speed at a moment
+title: Velocity at a moment
 stage: The derivative
 short: How 0/0 turns into a number
-terms: increment; average speed; instantaneous speed
+terms: increment; average velocity; instantaneous velocity
 book: I, §3.1–3.3, 3.5
 
-A speedometer shows $60$ km/h. Speed is distance divided by time, but the clock shows one moment, not an interval. In zero seconds the car has covered zero meters. What does the needle show then?
+A speedometer shows $60$ km/h. Speed is distance divided by time, but the clock shows one moment, not an interval. In zero seconds the car has covered zero meters. What does the needle show then? We will also care about the direction. Speed with a sign, plus forward and minus backward, is called velocity.
 
-## From average speed to instantaneous speed
+## From average velocity to instantaneous velocity
 
-Let $f(x)$ be the coordinate of the car at the moment $x$. The average speed between the moments $a$ and $b$ is
+Let $f(x)$ be the coordinate of the car at the moment $x$. The average velocity between the moments $a$ and $b$ is
 $$\frac{f(b)-f(a)}{b-a}.$$
 On the graph it is the slope of a secant, the line through two points of the graph. The numerator is called the increment of the function, the denominator the increment of the argument.
 
@@ -16,11 +16,11 @@ On the graph it is the slope of a secant, the line through two points of the gra
 The gray segment shows how much time has passed, the blue one how much has been covered. Lead the right point to the left one and watch the slope. For $b=3$ it is $2$, for $b=2$ already $1.5$, for $b=1.1$ only $1.05$ is left. When the points merge, the secant disappears, but the number the slope was going to remains.
 :::
 
-Nobody takes an interval of zero seconds. We take short intervals and see where the average speed tends. This is a limit, as in lesson {{limit}}.
+Nobody takes an interval of zero seconds. We take short intervals and see where the average velocity tends. This is a limit, as in lesson {{limit}}.
 
 ::: def Derivative
 $$f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}h$$
-Another notation: $\dfrac{df}{dx}$. If $f$ is a coordinate, $f'$ is the instantaneous speed. On the graph it is the slope of the tangent at the point $a$.
+Another notation: $\dfrac{df}{dx}$. If $f$ is a coordinate, $f'$ is the instantaneous velocity. On the graph it is the slope of the tangent at the point $a$.
 :::
 
 ::: example Example: a parabola by definition
@@ -39,14 +39,14 @@ Another notation: $\dfrac{df}{dx}$. If $f$ is a coordinate, $f'$ is the instanta
 
 The point $a$ can be moved, and every point has its own slope. So the derivative is itself a function, and it has a graph.
 
-::: try The graph of the speed
+::: try The graph of the velocity
 Drag the point from left to right. The slope of the tangent is plotted below. Where the upper graph rises, the lower one is above the axis, where it falls, below. And at the top and at the bottom of the valley the slope is zero.
 :::
 
-::: guess A car with a negative speed
+::: guess A car with a negative velocity
 At some moment $f'(a)=-20$. What is the car doing?
 ---
-Going backwards: the coordinate decreases. The sign tells the direction, and $|f'(a)|=20$ shows how fast.
+Going backwards: the coordinate decreases. The sign tells the direction, and $|f'(a)|=20$ is the speed.
 :::
 
 ::: def Derivative of a power
@@ -72,9 +72,9 @@ hint: $f'(x)=6x-4$.
 $6\cdot2-4=8$.
 :::
 
-::: input The coordinate of a body is $s(t)=t^3-6t$. Find the average speed between $t=1$ and $t=3$.
-wrong: That is the mean of the speeds at the ends. The speed does not change evenly, so this does not work.
-wrong: That is the distance, it still has to be divided by the time.
+::: input The coordinate of a body is $s(t)=t^3-6t$. Find the average velocity between $t=1$ and $t=3$.
+wrong: That is the mean of the velocities at the ends. The velocity does not change evenly, so this does not work.
+wrong: That is the displacement, it still has to be divided by the time.
 hint: $\dfrac{s(3)-s(1)}{3-1}$.
 
 $s(3)=9$, $s(1)=-5$, so $\dfrac{14}2=7$.

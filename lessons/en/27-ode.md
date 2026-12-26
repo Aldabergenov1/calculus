@@ -75,7 +75,7 @@ A weight on a spring is pulled back the harder the farther it has moved. The for
 ::: def The equation of oscillations
 All the solutions of $y''=-\omega^2y$ have the form
 $$y=A\cos\omega x+B\sin\omega x.$$
-The initial condition needs two numbers: the position $y(0)$ and the speed $y'(0)$.
+The initial condition needs two numbers: the position $y(0)$ and the velocity $y'(0)$.
 :::
 
 ::: example Example: the equation finds the cosine
@@ -88,8 +88,8 @@ The initial condition needs two numbers: the position $y(0)$ and the speed $y'(0
 **Answer:** $\boxed{y=1-\dfrac{x^2}{2!}+\dfrac{x^4}{4!}-\dots}$, the series of the cosine from lesson {{taylor-series}}.
 :::
 
-::: try Position and speed
-The second graph is the speed. When the weight is farthest from the center, the speed is zero, and it passes the center fastest. The fourth row computes $f''+f$. Turn any sliders, it stays zero.
+::: try Position and velocity
+The second graph is the velocity. When the weight is farthest from the center, the velocity is zero, and it passes the center fastest. The fourth row computes $f''+f$. Turn any sliders, it stays zero.
 :::
 
 Everything that was in the course has met here: a limit, a slope, an area, a series. From here the roads part. The complex plane, where the radius of convergence is explained, lives in “Contour”, matrices and systems of equations in “Basis”.

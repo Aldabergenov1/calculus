@@ -17,7 +17,7 @@ Press Zoom in: under the glass there are two lines with the slopes $2$ and $1$. 
 If $f(x)\approx f'(a)(x-a)$ and $g(x)\approx g'(a)(x-a)$, the factor $x-a$ cancels, and the ratio of the slopes is left.
 
 ::: def L’Hôpital’s rule
-Let both functions tend to zero or both to infinity as $x\to a$, and let $g'\ne0$ near $a$. If the limit on the right exists, then
+Let both functions tend to zero or both to infinity as $x\to a$, and let $g'\ne0$ near $a$. If the limit of the ratio of the derivatives exists, then
 $$\lim_{x\to a}\frac{f(x)}{g(x)}=\lim_{x\to a}\frac{f'(x)}{g'(x)}.$$
 The point $a$ may also be infinity.
 :::

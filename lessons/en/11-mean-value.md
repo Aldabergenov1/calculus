@@ -8,7 +8,7 @@ A camera at the beginning of a road section photographed a car at $12{:}00$, a c
 
 ## A chord and a tangent
 
-The average speed on a graph is the slope of a chord, a segment between two points. The instantaneous speed is the slope of a tangent.
+The average velocity on a graph is the slope of a chord, a segment between two points. The instantaneous velocity is the slope of a tangent.
 
 ::: try Move the chord
 Press Move the chord. The line rises parallel to itself until it has a single point in common with the graph. There it is a tangent, with the same slope as the chord. Drag the right end: the point of contact moves but does not disappear.

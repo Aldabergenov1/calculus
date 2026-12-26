@@ -4,11 +4,11 @@ short: Functions that survive differentiation
 terms: table of derivatives; harmonic oscillation
 book: I, §3.6, 3.8, 3.12, 3.14–3.15
 
-A swing is fastest at the bottom, and at the extreme positions it stops for a moment. If the deviation changes as a sine, how does the speed change?
+A swing is fastest at the bottom, and at the extreme positions it stops for a moment. If the deviation changes as a sine, how does the velocity change?
 
 ## Sine and cosine
 
-::: try The speed of a swing
+::: try The velocity of a swing
 Drag the point from left to right. The slope draws the same wave below, only shifted: at zero, where the sine is steepest, it is at its top, and where the sine turns, it passes through zero. This is the cosine.
 :::
 
@@ -44,6 +44,12 @@ Under the slider is the ratio of the slope to the height. Move $p$: the ratio do
 :::
 
 This base is $e\approx2.718$ from lesson {{sequence}}, and that is why it is chosen.
+
+::: more Why it is the same e
+Let $a$ be the base for which $\dfrac{a^h-1}h\to1$ as $h\to0$. Take $h$ such that $a^h=1+\dfrac1n$. As $n$ grows, $h$ tends to zero, and $\dfrac{a^h-1}h=\dfrac1{nh}\to1$, so $nh\to1$. Raise the equality to the power $n$:
+$$\left(1+\frac1n\right)^n=a^{nh}\to a^1=a.$$
+On the left is the very sequence whose limit was called $e$.
+:::
 
 ::: def Derivative of an exponential function
 $$(e^x)'=e^x,\qquad(a^x)'=a^x\ln a$$
