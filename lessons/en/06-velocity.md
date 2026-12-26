@@ -2,6 +2,7 @@ title: Velocity at a moment
 stage: The derivative
 short: How 0/0 turns into a number
 terms: increment; average velocity; instantaneous velocity
+also: definition of the derivative; power rule
 book: I, §3.1–3.3, 3.5
 
 A speedometer shows $60$ km/h. Speed is distance divided by time, but the clock shows one moment, not an interval. In zero seconds the car has covered zero meters. What does the needle show then? We will also care about the direction. Speed with a sign, plus forward and minus backward, is called velocity.

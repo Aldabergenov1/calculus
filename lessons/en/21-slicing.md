@@ -2,6 +2,7 @@ title: Slice and add up
 stage: Techniques and applications
 short: Area, length and volume by one recipe
 terms: method of sections; disk
+also: volume of revolution; area between curves; arc length
 book: I, §12.1, 12.3–12.5
 
 A tomograph does not see the whole body. It makes thin slices, and the volume is put together from the areas of the slices multiplied by their thickness. An integral can do the same with any quantity that can be sliced.

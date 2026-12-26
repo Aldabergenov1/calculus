@@ -2,14 +2,15 @@ title: A graph and its motions
 stage: Functions and limits
 short: How to shift and stretch any curve
 terms: domain; argument
+also: transformations of graphs; composition
 book: I, §1.6–1.9
 
-A pure tone is written by one formula: $y=k\sin(\omega(x-c))$. The number $k$ is responsible for loudness, $\omega$ for pitch, $c$ for the moment when the sound began. All three can be seen on the graph, and they change it in the same way for any function, be it a sine or a parabola.
+Throw a ball up. At every moment it is at some single height. Put the time to the right and the height upwards, and you get an arc that shows the whole flight at once. If the ball is thrown later or from a balcony, the arc moves but keeps its shape. How is this written in a formula?
 
 ## A number in, a number out
 
 ::: def A function and its graph
-A function $f$ assigns exactly one number $f(x)$ to every number $x$ of its domain. The graph of $f$ consists of all points $(x,f(x))$.
+A function $f$ works like a machine: give it a number $x$ and get exactly one number $f(x)$. All the numbers the machine accepts are its domain. The graph of $f$ consists of all points $(x,f(x))$.
 :::
 
 The number $x$ is called the argument. The words “exactly one” are easy to check by eye: a vertical line meets the graph at most once. So a circle is not the graph of a function, but its upper half is.
@@ -24,7 +25,7 @@ Drag the point. The dashed lines show the input on the horizontal axis and the o
 - $f(x)+d$ raises the graph by $d$;
 - $f(x-c)$ shifts it to the right by $c$;
 - $k\,f(x)$ stretches it vertically $k$ times;
-- $f(\omega x)$ squeezes it horizontally $\omega$ times if $\omega>1$.
+- $f(\omega x)$ squeezes it horizontally $\omega$ times if $\omega>1$ (this is the Greek letter omega).
 :::
 
 ::: guess Where the graph goes
@@ -38,6 +39,8 @@ Turn the sliders one at a time. What does a negative $k$ do to the wave? Then re
 :::
 
 For $k<0$ the graph is also turned upside down.
+
+It is enough to recognize the wave $\sin(x)$ by its look here, the sine itself will be needed later. But sound is made with exactly these knobs. A pure tone is $y=k\sin(\omega(x-c))$: $k$ is responsible for loudness, $\omega$ for pitch, $c$ for the moment when the sound began.
 
 ::: example Example: a hidden parabola
 **Given.** $y=x^2-6x+11$. How is it obtained from $y=x^2$?

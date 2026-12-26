@@ -2,6 +2,7 @@ title: The fundamental theorem: the slope of an area
 stage: The integral
 short: The derivative of an area is the height of the graph
 terms: antiderivative; increment
+also: Newton–Leibniz formula; fundamental theorem of calculus; derivative of an integral
 book: I, §11.3–11.4
 
 Under the line $y=t$ from $0$ to $x$ there is a triangle of area $\frac{x^2}2$. Take the derivative of this area: it is $x$, the height of the line at the right edge. Under the horizontal line $y=3$ there is a rectangle of area $3x$, and its derivative $3$ is again the height.

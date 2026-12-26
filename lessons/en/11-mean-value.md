@@ -2,6 +2,7 @@ title: Growth and the mean value theorem
 stage: What the derivative tells about a graph
 short: The average speed must have been the instantaneous one
 terms: chord; monotonicity
+also: Rolle theorem; Lagrange theorem; increasing and decreasing
 book: I, §4.1–4.2, 5.2
 
 A camera at the beginning of a road section photographed a car at $12{:}00$, a camera at the end, $10$ km further, at $12{:}05$. The limit is $100$ km/h, and at both cameras the needle was at $90$. The fine will come anyway: $10$ km in $5$ minutes is $120$ km/h on average. So at some moment the speed was exactly $120$.

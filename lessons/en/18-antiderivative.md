@@ -2,6 +2,7 @@ title: Antiderivatives
 stage: The integral
 short: How to restore a function from its slope
 terms: constant of integration; initial condition
+also: indefinite integral; table of integrals
 book: I, §10.1–10.3, 10.14
 
 From the records of a speedometer one can find how far a car has gone. But they do not say where it started: two cars set out from two towns, their speeds are equal all the time, and the distance between them does not change. The derivative is silent about such a shift.

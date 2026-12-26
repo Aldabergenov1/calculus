@@ -2,6 +2,7 @@ title: The chain rule
 stage: The derivative
 short: Stretching factors are multiplied
 terms: inner function; inverse function
+also: derivative of a composite function; implicit differentiation
 book: I, §3.9, 3.11, 3.13
 
 One turn of the pedals gives three turns of a bicycle wheel. One turn of the wheel carries you two meters forward. How many meters does a turn of the pedals give? Six, and the numbers were multiplied to get it. The derivative of a composite function works in the same way.

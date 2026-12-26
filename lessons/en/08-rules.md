@@ -2,6 +2,7 @@ title: Products and quotients
 stage: The derivative
 short: Two strips and a tiny corner
 terms: product rule; quotient rule
+also: product rule; quotient rule; differentiation rules
 book: I, §3.7
 
 Both sides of a square with the side $x$ grow, each at the rate $1$. If the derivative of a product were the product of the derivatives, the area would grow at the rate $1\cdot1=1$. In fact $(x^2)'=2x$. A picture shows where the two comes from.

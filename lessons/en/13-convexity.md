@@ -2,6 +2,7 @@ title: Convexity and the shape of a graph
 stage: What the derivative tells about a graph
 short: Which way a graph is curved and what the second derivative says
 terms: acceleration; asymptote
+also: second derivative; inflection point; curve sketching
 book: I, §3.22, 3.25, 5.5, 5.9–5.11
 
 “Inflation has slowed down,” they say in the news, and prices in the shop are still rising. There is no contradiction. Prices are a function, inflation is its slope, and the slowing down is about the slope of the slope.

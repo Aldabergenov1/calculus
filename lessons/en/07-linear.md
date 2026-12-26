@@ -2,6 +2,7 @@ title: A line under the glass
 stage: The derivative
 short: Close up, a smooth curve looks like its tangent
 terms: linear approximation; corner
+also: tangent line; differential; Newton method; differentiability
 book: I, §3.4, 3.20–3.21, 3.26, 6.8
 
 The Earth is round, but a football field is flat. Take any smooth graph, zoom in far enough, and you will see a straight line.

@@ -2,6 +2,7 @@ title: The limit of a function
 stage: Functions and limits
 short: What happens near a point where nothing can be computed
 terms: limit at infinity; one-sided limit
+also: conjugate; limits with roots; squeeze theorem; delta
 book: I, §2.2–2.6
 
 Put $x=0$ into $\dfrac{\sin x}x$. You get $\frac00$, and a calculator refuses to answer. But near zero all is quiet: $\dfrac{\sin 0.1}{0.1}\approx0.9983$, $\dfrac{\sin0.01}{0.01}\approx0.99998$.
@@ -56,6 +57,20 @@ It gets interesting when $A=B=0$. The rule is silent, and we have to see what ca
 **Step 2.** For $x\ne2$ the fraction equals $x+2$. The point $x=2$ does not take part in the limit, so we may cancel.
 
 **Answer:** $\boxed{4}$
+:::
+
+Roots do not factor, but one can multiply by the conjugate: $(\sqrt a-b)(\sqrt a+b)=a-b^2$.
+
+::: example Example: infinity minus infinity
+**Given.** $\displaystyle\lim_{x\to+\infty}\left(\sqrt{x^2+4x}-x\right)$. The notation $x\to+\infty$ means that $x$ goes to the right without stopping. Both terms grow, and nothing is clear at once.
+
+**Step 1.** Multiply and divide by the sum $\sqrt{x^2+4x}+x$. What remains at the top is $(x^2+4x)-x^2=4x$.
+
+**Step 2.** Divide the top and the bottom by $x>0$: $\ \dfrac{4x}{\sqrt{x^2+4x}+x}=\dfrac4{\sqrt{1+\frac4x}+1}$.
+
+**Step 3.** The fraction $\frac4x$ tends to zero, and $1+1$ is left below.
+
+**Answer:** $\boxed{2}$
 :::
 
 ::: def The squeeze theorem
@@ -119,4 +134,21 @@ $\dfrac{2\sin^2\frac x2}{x^2}=\dfrac12\left(\dfrac{\sin\frac x2}{\frac x2}\right
 
 ::: do The widest window
 Here $\varepsilon=1$. Find the widest window in which the graph still stays in the band. See which side gets in the way first, the left or the right.
+:::
+
+::: input Find $\displaystyle\lim_{x\to0}\frac{\sqrt{x+9}-3}x$.
+wrong: $\frac00$ is not an answer yet. Multiply by the sum $\sqrt{x+9}+3$.
+wrong: After multiplying the bottom has a sum of two threes.
+wrong: The fraction is upside down: the sum of the root and three is in the denominator.
+hint: $(\sqrt{x+9}-3)(\sqrt{x+9}+3)=x$.
+
+$\dfrac{x}{x\left(\sqrt{x+9}+3\right)}=\dfrac1{\sqrt{x+9}+3}\to\dfrac16$.
+:::
+
+::: input Find $\displaystyle\lim_{x\to+\infty}\left(\sqrt{x^2+6x}-x\right)$.
+wrong: Both parts grow, but their difference does not vanish. Multiply by the conjugate.
+wrong: The root below behaves like $x$, and together with the second term it is about $2x$.
+hint: After multiplying the top is $6x$.
+
+$\dfrac{6x}{\sqrt{x^2+6x}+x}=\dfrac6{\sqrt{1+\frac6x}+1}\to3$.
 :::

@@ -2,6 +2,7 @@ title: Sequences
 stage: Functions and limits
 short: A band, a number and the constant e
 terms: recursive sequence; bounded sequence
+also: limit of a sequence; the number e; epsilon
 book: I, §2.1, 2.7
 
 A bank pays $100\,\%$ a year. One dollar turns into two. If it pays $50\,\%$ every half a year, you get $1.5^2=2.25$. Every month: $2.61$. Every day: $2.71$. Can one get rich by adding interest every second?
@@ -15,15 +16,19 @@ A function whose inputs are the numbers $1,2,3,\dots$ Its values are written wit
 On a graph these are separate points: the number is horizontal, the value vertical.
 
 ::: try Make the band narrower
-The points $1+\frac{(-1)^n}n$ jump around one. Filled points lie in the band, hollow ones are outside. Under the row `band` you see the number from which all the points are inside: for $\varepsilon=0.3$ it is $4$, for $\varepsilon=0.1$ already $11$. Make the band narrower and watch it grow.
+The points $1+\frac{(-1)^n}n$ jump around one. Filled points lie in the band, hollow ones are outside. The slider $\varepsilon$ (read “epsilon”) is half of the width of the band. Under the row `band` you see the number from which all the points are inside: for $\varepsilon=0.3$ it is $4$, for $\varepsilon=0.1$ already $11$. Make the band narrower and watch it grow.
 :::
+
+Let us say it in words. Draw a band of any width around the height $L$, be it as thin as a hair. If from some number on all the points stay inside, then $L$ is the limit. It is a game: an opponent chooses the band, you choose the number. There is a limit if you can cope with any band.
+
+It remains to write the same in symbols. A point is inside the band when its distance to $L$ is less than $\varepsilon$, that is $|a_n-L|<\varepsilon$. The number from which this is true is called $N$. And $n\to\infty$ means that the numbers grow without stopping.
 
 ::: def Limit of a sequence
 $\displaystyle\lim_{n\to\infty}a_n=L$ if for every $\varepsilon>0$ there is a number $N$ from which on
 $$|a_n-L|<\varepsilon.$$
 :::
 
-An opponent chooses the band, you choose the number. There is a limit if you can cope with any band.
+For example, $a_n=\frac1n$ has the limit $0$. The opponent says $\varepsilon=0.01$, you answer $N=101$: all the terms from $\frac1{101}$ on are less than $0.01$. To $\varepsilon=0.001$ you answer $N=1001$.
 
 ::: guess Half of the points
 In the sequence $1,\ \frac12,\ 1,\ \frac13,\ 1,\ \frac14,\dots$ infinitely many terms are equal to $1$. Is it true that its limit is $1$?

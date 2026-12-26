@@ -2,6 +2,7 @@ title: An infinite figure
 stage: Techniques and applications
 short: When an infinitely long region has a finite area
 terms: convergence; divergence
+also: improper integral; comparison test
 book: I, §11.7
 
 Imagine a fence that goes to the right without end but gets lower and lower. Is one can of paint enough for it? It depends on how fast it gets lower. For $\frac1{x^2}$ it is enough, for $\frac1x$ no can is.

@@ -2,6 +2,7 @@ title: Signed area and the mean
 stage: The integral
 short: Area below the axis is subtracted, and hills can be leveled
 terms: even function; odd function
+also: properties of the integral; mean value; distance and displacement
 book: I, §11.3
 
 Five steps forward, five steps back. Ten steps have been made, and you stand where you started. The integral of velocity answers the second question: how far you have moved. To find how much was walked, the sign has to be removed first.

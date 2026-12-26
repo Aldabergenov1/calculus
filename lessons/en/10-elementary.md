@@ -2,6 +2,7 @@ title: Sine, exponential, logarithm
 stage: The derivative
 short: Functions that survive differentiation
 terms: table of derivatives; harmonic oscillation
+also: derivative of sine; derivative of the logarithm; derivative of the exponential
 book: I, §3.6, 3.8, 3.12, 3.14–3.15
 
 A swing is fastest at the bottom, and at the extreme positions it stops for a moment. If the deviation changes as a sine, how does the velocity change?

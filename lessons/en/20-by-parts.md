@@ -2,6 +2,7 @@ title: Integration by parts
 stage: Techniques and applications
 short: A curve divides a rectangle into two integrals
 terms: boundary term
+also: integration by parts
 book: I, §10.6, 11.6
 
 In lesson {{antiderivative}} there was a check: $(x\sin x+\cos x)'=x\cos x$. Checking is easy, but how does one guess it? A substitution does not help: there is no suitable derivative nearby. But $x\cos x$ is a product, and products have a rule of their own.

@@ -2,6 +2,7 @@ title: An equation with a slope in it
 stage: Taylor series and beyond
 short: A way into differential equations
 terms: initial condition; Euler method
+also: differential equations; separation of variables; initial value problem
 book: II, §1.1–1.4, 1.21, 1.32
 
 A cup of coffee cools the faster the hotter it is. The rate depends on the temperature, and the temperature changes at this rate. Such a relation is written as an equation where the unknown is a function, and its derivative stands next to it.

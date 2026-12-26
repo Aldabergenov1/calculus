@@ -2,6 +2,7 @@ title: Maxima and minima
 stage: What the derivative tells about a graph
 short: The largest box from one sheet
 terms: critical point; extremum
+also: optimization; greatest and least value; Fermat theorem
 book: I, §5.3–5.7
 
 There is a square sheet of cardboard, $3\times3$ decimeters. We cut equal squares out of its corners, fold the walls and get a box without a lid. Cut a little, and the box is flat. Cut a lot, and a narrow well remains. How many liters can be squeezed out of the sheet?

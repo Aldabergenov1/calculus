@@ -2,6 +2,7 @@ title: Continuity
 stage: Functions and limits
 short: Why a root has to exist
 terms: discontinuity; bisection method
+also: continuous function; intermediate value theorem; bisection
 book: I, §2.9–2.10
 
 Right now there are two opposite points on the equator with the same temperature. Nobody knows where they are, but they exist, and no thermometer is needed to prove it. It is enough that temperature changes without jumps.

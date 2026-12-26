@@ -2,6 +2,7 @@ title: Area by columns
 stage: The integral
 short: How to find the distance if the odometer is broken
 terms: integral sum; upper sum; lower sum
+also: definite integral; Riemann sum; Darboux sums
 book: I, §11.1–11.2
 
 The odometer of a car is broken, the speedometer works. Once a minute you write down the speed. How far did you go in an hour? In every minute it is about “speed times a minute”, and these pieces have to be added up. There is an error, because the speed changed within the minute. Write it down more often, and the error decreases.

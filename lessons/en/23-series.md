@@ -2,6 +2,7 @@ title: The sum of a series
 stage: Taylor series and beyond
 short: How to add infinitely many numbers
 terms: partial sum; harmonic series
+also: geometric series; geometric progression
 book: II, §4.1–4.2
 
 What is $0.999\dots$ equal to? It is an infinite sum $\frac9{10}+\frac9{100}+\frac9{1000}+\dots$ Infinitely many numbers cannot be added one by one. But we can keep adding and see where the result goes: $0.9$, $0.99$, $0.999$. It goes to $1$, and we say that the sum equals $1$. Not “almost” but exactly, because this is how the sum is defined.

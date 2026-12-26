@@ -2,6 +2,7 @@ title: L’Hôpital’s rule and little o
 stage: What the derivative tells about a graph
 short: Zero over zero is decided by the ratio of slopes
 terms: indeterminate form; rate of growth
+also: indeterminate forms; one to the infinity; little o
 book: I, §2.11, 4.3–4.5
 
 The Marquis de l’Hôpital paid Johann Bernoulli to send him his discoveries. One of them got into the marquis’s textbook of 1696 and has borne his name ever since. The rule is short, and under a magnifying glass it is almost obvious.
@@ -62,6 +63,20 @@ The sign $\ll$ means that the ratio of the left function to the right one tends 
 Other indeterminate forms are first turned into a fraction. For example, $x\ln x$ as $x\to0^+$ is $0\cdot\infty$:
 $$x\ln x=\frac{\ln x}{1/x},\qquad\frac{1/x}{-1/x^2}=-x\to0.$$
 
+The power $1^\infty$ is deceptive: the base pulls to one, the exponent speeds up, and it is not clear in advance which is stronger. A logarithm helps.
+
+::: example Example: one to the power of infinity
+**Given.** $\displaystyle\lim_{x\to0}(1+2x)^{3/x}$.
+
+**Step 1.** Denote the expression by $y$ and take the logarithm: $\ \ln y=\dfrac{3\ln(1+2x)}x$. This is already $\frac00$.
+
+**Step 2.** By L’Hôpital’s rule: $\ \dfrac{3\cdot\frac2{1+2x}}1\to6$.
+
+**Step 3.** If $\ln y\to6$, then $y\to e^6$.
+
+**Answer:** $\boxed{e^6}$
+:::
+
 ## Little o
 
 ::: def Little o
@@ -117,4 +132,22 @@ $\dfrac1{2x^2}\to\dfrac12$.
 
 ::: do Merge two lines
 Choose $k$ for which $\dfrac{f(x)}{g(x)}\to1$ at zero. Under the glass both curves should merge, although from afar they remain different.
+:::
+
+::: input Find $\displaystyle\lim_{x\to0}(\cos x)^{1/x^2}$.
+wrong: The base goes to one, but the exponent goes to infinity. Take the logarithm.
+wrong: The cosine is less than one, so the logarithm is negative.
+wrong: That is the limit of the logarithm. It remains to come back to the expression itself.
+hint: $\ln y=\dfrac{\ln\cos x}{x^2}$.
+
+L’Hôpital’s rule for $\dfrac{\ln\cos x}{x^2}$ gives $\dfrac{-\tan x}{2x}\to-\dfrac12$, so the limit is $e^{-1/2}$.
+:::
+
+::: input Find $\displaystyle\lim_{x\to\infty}\left(\frac{x+3}{x-1}\right)^x$.
+wrong: The fraction tends to one, but the exponent grows without bound.
+wrong: The shift in the denominator matters too: $\frac{x+3}{x-1}=1+\frac4{x-1}$.
+wrong: The minus before one in the denominator makes the fraction larger, not smaller.
+hint: Separate the one: $\dfrac{x+3}{x-1}=1+\dfrac4{x-1}$.
+
+$x\ln\left(1+\dfrac4{x-1}\right)\to4$, so the limit is $e^4$.
 :::

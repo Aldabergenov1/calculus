@@ -2,6 +2,7 @@ title: The Taylor polynomial
 stage: Taylor series and beyond
 short: A line, a parabola and so on stick to the graph
 terms: factorial; remainder
+also: Taylor formula; Maclaurin polynomial; Lagrange remainder
 book: I, §4.6–4.7
 
 All computation on a processor rests on addition and multiplication. The sine has to be reduced to them too. And a polynomial can be made of addition and multiplication. So we need a polynomial that cannot be told from the sine.

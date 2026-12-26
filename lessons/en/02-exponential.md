@@ -2,6 +2,7 @@ title: The exponential function and the logarithm
 stage: Functions and limits
 short: Growth that overtakes any power
 terms: base; natural logarithm; doubling time
+also: exponential function; properties of logarithms
 book: I, §1.8, 2.8
 
 Take a sheet of paper $0.1$ mm thick and fold it in half. Then again. If you managed to do this $42$ times, the stack would reach the Moon: $2^{42}\cdot0.1$ mm is almost $440$ thousand kilometers.
@@ -22,6 +23,7 @@ Here is the ratio $\dfrac{x^n}{2^x}$. Increase $n$: the hump gets higher and mov
 
 ::: def The exponential function against a power
 If $a>1$, then for any $n$
+The arrow reads “tends to”: the farther $x$ goes to the right, the closer the fraction is to zero, as close as you like.
 $$\frac{x^n}{a^x}\to0\quad\text{as }x\to+\infty.$$
 :::
 

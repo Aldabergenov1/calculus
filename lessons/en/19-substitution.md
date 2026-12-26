@@ -2,6 +2,7 @@ title: Substitution
 stage: Techniques and applications
 short: Strips change their width and height, and the area remains
 terms: change of variable; limits of integration
+also: u-substitution; change of variable
 book: I, §10.4, 11.5
 
 $\displaystyle\int2x\cos(x^2)\,dx$ is not in the table. But look closer: inside the cosine there is $x^2$, and outside there is $2x$, the derivative of what is inside. Somebody has already applied the chain rule, and we only have to read it backwards: $\bigl(\sin(x^2)\bigr)'=\cos(x^2)\cdot2x$. This move is also called a change of variable.

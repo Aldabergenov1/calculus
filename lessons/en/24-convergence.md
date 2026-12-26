@@ -2,6 +2,7 @@ title: When a series converges
 stage: Taylor series and beyond
 short: Tests for convergence and a sum that depends on the order
 terms: absolute convergence; conditional convergence
+also: convergence tests; ratio test; Leibniz test; integral test
 book: II, §4.3–4.8
 
 The sum $1-\frac12+\frac13-\frac14+\dots$ equals $\ln2$. Take the very same numbers in another order: two positive ones, one negative, again two positive ones. The result is $\frac32\ln2$, one and a half times as much. Rearranging the terms has changed the sum. Soon we will see with which series this happens.

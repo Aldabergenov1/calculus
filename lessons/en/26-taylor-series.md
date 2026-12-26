@@ -2,6 +2,7 @@ title: Taylor series and where they work
 stage: Taylor series and beyond
 short: The sine is covered completely, another curve only up to one
 terms: power series; interval of convergence
+also: Maclaurin series; radius of convergence
 book: II, §4.13–4.21
 
 The graph of $\frac1{1+x^2}$ is a quiet smooth hill without breaks and corners. But the Taylor polynomials built at its top fly off to infinity beyond the point $x=1$, however many powers we take. Nothing happens on the graph itself at this place.
